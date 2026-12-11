@@ -1,0 +1,103 @@
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 70px;
+    background-color: #fc6819;
+    padding: 0 20px;
+}
+
+nav a {
+    text-decoration: none;
+    color: white;
+    margin-left: 20px;
+}
+
+h2 {
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    color: white;
+}
+
+.searchbar {
+    border-radius: 20px;
+    width: 250px;
+    height: 35px;
+    background-color: white;
+    padding: 5px 15px;
+    display: flex;
+    align-items: center;
+}
+
+.searchbar input {
+    border: none;
+    outline: none;
+    flex: 1;
+    width: 100%;
+    font-size: 14px;
+}
+
+.searchbar img {
+    width: 20px;
+    height: 20px;
+    object-fit: contain;
+}
+
+.container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 150px;
+}
+
+body {
+    background-color: #FC8019;
+    margin: 0;
+}
+
+
+.foods {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+    padding: 10px;
+}
+
+
+.food-card {
+    width: 200px;
+    height: 280px;
+    background-color: white;
+    border-radius: 15px;
+    text-align: center;
+    padding: 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+    transition: transform 0.3s;
+}
+
+.food-card:hover {
+    transform: translateY(-5px);
+}
+
+
+.food-card img {
+    width: 200px;
+    height: 150px;
+    border-radius: 12px;
+    object-fit: cover;
+}
+
+.food-card button {
+    height: 35px;
+    width: 150px;
+    background-color: #FC8019;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.food-card button:hover {
+    background-color: #e66d0c;
+}
