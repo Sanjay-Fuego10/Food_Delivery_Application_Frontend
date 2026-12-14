@@ -1,0 +1,214 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>My Cart - Foodie</title>
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+          rel="stylesheet">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg bg-white shadow-sm">
+        <div class="container">
+
+            <a class="navbar-brand fw-bold text-warning fs-3"
+               href="index.html">
+                Foodie
+            </a>
+
+            <div class="ms-auto">
+                <a href="index.html" class="btn btn-outline-warning">
+                    Continue Shopping
+                </a>
+            </div>
+
+        </div>
+    </nav>
+
+
+    <!-- Cart Section -->
+    <section class="cart-section py-5">
+
+        <div class="container">
+
+            <h2 class="text-center mb-2">
+                Your Shopping Cart 🛒
+            </h2>
+
+            <p class="text-center text-muted mb-5">
+                Review your selected food items
+            </p>
+
+            <div class="row g-4">
+
+                <!-- Cart Items -->
+                <div class="col-lg-8">
+
+                    <!-- Item 1 -->
+                    <div class="cart-page-item">
+
+                        <div>
+                            <h5>Chicken Burger</h5>
+                            <p>₹149 per item</p>
+                        </div>
+
+                        <div class="text-center">
+                            <button class="btn btn-sm btn-secondary"
+                                    type="button">−</button>
+
+                            <strong class="mx-2">2</strong>
+
+                            <button class="btn btn-sm btn-secondary"
+                                    type="button">+</button>
+                        </div>
+
+                        <div>
+                            <strong>₹298</strong>
+                        </div>
+
+                        <button class="btn btn-sm btn-danger"
+                                type="button">
+                            Remove
+                        </button>
+
+                    </div>
+
+
+                    <!-- Item 2 -->
+                    <div class="cart-page-item">
+
+                        <div>
+                            <h5>Margherita Pizza</h5>
+                            <p>₹199 per item</p>
+                        </div>
+
+                        <div class="text-center">
+                            <button class="btn btn-sm btn-secondary"
+                                    type="button">−</button>
+
+                            <strong class="mx-2">1</strong>
+
+                            <button class="btn btn-sm btn-secondary"
+                                    type="button">+</button>
+                        </div>
+
+                        <div>
+                            <strong>₹199</strong>
+                        </div>
+
+                        <button class="btn btn-sm btn-danger"
+                                type="button">
+                            Remove
+                        </button>
+
+                    </div>
+
+                </div>
+
+
+                <!-- Order Summary -->
+                <div class="col-lg-4">
+
+                    <div class="order-summary">
+
+                        <h4>Order Summary</h4>
+
+                        <hr>
+
+                        <div class="d-flex justify-content-between mb-3">
+                            <span>Subtotal</span>
+                            <strong>₹497</strong>
+                        </div>
+
+                        <div class="d-flex justify-content-between mb-3">
+                            <span>Delivery Fee</span>
+                            <strong>₹40</strong>
+                        </div>
+
+                        <hr>
+
+                        <div class="d-flex justify-content-between mb-4">
+                            <h5>Total</h5>
+                            <h5>₹537</h5>
+                        </div>
+
+                        <a href="checkout.html"
+                           class="btn btn-warning w-100">
+                            Proceed to Checkout
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+<!-- Footer Section -->
+<footer class="footer-section">
+
+    <div class="container">
+
+        <div class="row">
+
+            <!-- Brand Information -->
+            <div class="col-lg-4 col-md-6 mb-4">
+                <h3 class="footer-logo">Foodie</h3>
+
+                <p>
+                    Delicious food delivered to your doorstep.
+                    Enjoy your favourite meals anytime, anywhere!
+                </p>
+            </div>
+
+            <!-- Quick Links -->
+            <div class="col-lg-4 col-md-6 mb-4">
+                <h5>Quick Links</h5>
+
+                <ul class="footer-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="login.html">Login</a></li>
+                    <li><a href="register.html">Register</a></li>
+                    <li><a href="cart.html">My Cart</a></li>
+                </ul>
+            </div>
+
+            <!-- Contact Information -->
+            <div class="col-lg-4 col-md-6 mb-4">
+                <h5>Contact Us</h5>
+
+                <p>Email: support@foodie.com</p>
+                <p>Phone: +91 98765 43210</p>
+                <p>Location: Coimbatore, India</p>
+            </div>
+
+        </div>
+
+        <hr>
+
+        <div class="text-center">
+            <p class="mb-0">
+                © 2026 Foodie. All Rights Reserved.
+            </p>
+        </div>
+
+    </div>
+
+</footer>
+
+</body>
+</html>

@@ -1,72 +1,403 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="style.css">
-    <title>Swiggy Food Ordering</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <title>Document</title>
 </head>
-
 <body>
-
-    <!-- Navigation Bar -->
-    <nav>
-        <h2>Swiggy</h2>
-        <div>
-            <a href="#">Dashboard</a>
-            <a href="#">Cart</a>
-            <a href="#">Offers</a>
-        </div>
-    </nav>
-
-    <!-- Search Bar -->
+    
+<nav class="navbar navbar-expand-lg bg-white shadow-sm">
     <div class="container">
-        <div class="searchbar">
-            <input type="text" placeholder="Search here...">
-            <img src="./asset/3255265-200.png" alt="Search">
+
+        <!-- Brand -->
+        <a class="navbar-brand fw-bold text-warning fs-3" href="#">
+            Foodie
+        </a>
+
+        <!-- Navigation Links -->
+        <div class="navbar-nav ms-auto d-flex flex-row align-items-center gap-4">
+
+            <a class="nav-link active" href="#">Home</a>
+            <a class="nav-link" href="#">Restaurants</a>
+            <a class="nav-link" href="#">Offers</a>
+            <a class="nav-link" href="#">About Us</a>
+
+            <a class="btn btn-outline-warning" href="login.html">
+                Login
+            </a>
+
+            
+<a href="cart.html" class="btn btn-warning">
+    🛒 Cart
+</a>
+
+
         </div>
     </div>
+</nav>
 
-    <!-- Food Cards -->
-    <div class="foods">
+<!-- Hero Section -->
+<section class="hero-section py-5">
+    <div class="container">
+        <div class="row align-items-center">
 
-        <div class="food-card">
-            <img src="./asset/download.jpg" alt="Biriyani">
-            <h3>Biriyani</h3>
-            <p>300 INR</p>
-            <button>Add To Cart</button>
+            <!-- Left Content -->
+            <div class="col-lg-6">
+                <h1 class="hero-title">
+                    Delicious Food,
+                    <span>Delivered</span>
+                    To Your Doorstep!
+                </h1>
+
+                <p class="hero-description mt-3">
+                    Discover the best restaurants around you
+                    and enjoy your favourite meals delivered
+                    fresh and fast to your home.
+                </p>
+
+                <div class="input-group mt-4 hero-search">
+                    <input type="text"
+                           class="form-control"
+                           placeholder="Search for food or restaurants">
+
+                    <button class="btn btn-orange">
+                        Find Food
+                    </button>
+                </div>
+
+                <p class="mt-3 text-muted">
+                    <strong>Popular:</strong>
+                    Pizza, Burger, Biryani, Pasta
+                </p>
+            </div>
+
+            <!-- Right Image -->
+            <div class="col-lg-6 text-center mt-4 mt-lg-0">
+                <img
+                    src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=800"
+                    class="img-fluid rounded-4 hero-image"
+                    alt="Delicious burger">
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- Food Categories Section -->
+<section class="categories-section py-5">
+    <div class="container">
+
+        <div class="text-center mb-5">
+            <h2 class="section-title">Explore Food Categories</h2>
+            <p class="text-muted">
+                Choose your favourite food from our popular categories
+            </p>
         </div>
 
-        <div class="food-card">
-            <img src="./asset/download (4).jpg" alt="Chapathi">
-            <h3>Chapathi</h3>
-            <p>50 INR</p>
-            <button>Add To Cart</button>
+        <div class="row g-4">
+
+            <!-- Pizza -->
+            <div class="col-6 col-md-4 col-lg-2">
+                <div class="category-card text-center">
+                    <img src="https://images.unsplash.com/photo-1513104890138-7c749659a591?w=300"
+                         alt="Pizza">
+                    <h5>Pizza</h5>
+                </div>
+            </div>
+
+            <!-- Burger -->
+            <div class="col-6 col-md-4 col-lg-2">
+                <div class="category-card text-center">
+                    <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=300"
+                         alt="Burger">
+                    <h5>Burgers</h5>
+                </div>
+            </div>
+
+            <!-- Biryani -->
+            <div class="col-6 col-md-4 col-lg-2">
+                <div class="category-card text-center">
+                    <img src="https://images.unsplash.com/photo-1589302168068-964664d93dc0?w=300"
+                         alt="Biryani">
+                    <h5>Biryani</h5>
+                </div>
+            </div>
+
+            <!-- Pasta -->
+            <div class="col-6 col-md-4 col-lg-2">
+                <div class="category-card text-center">
+                    <img src="https://images.unsplash.com/photo-1473093295043-cdd812d0e601?w=300"
+                         alt="Pasta">
+                    <h5>Pasta</h5>
+                </div>
+            </div>
+
+            <!-- Chinese -->
+            <div class="col-6 col-md-4 col-lg-2">
+                <div class="category-card text-center">
+                    <img src="https://images.unsplash.com/photo-1526318896980-cf78c088247c?w=300"
+                         alt="Chinese">
+                    <h5>Chinese</h5>
+                </div>
+            </div>
+
+            <!-- Desserts -->
+            <div class="col-6 col-md-4 col-lg-2">
+                <div class="category-card text-center">
+                    <img src="https://images.unsplash.com/photo-1551024506-0bccd828d307?w=300"
+                         alt="Desserts">
+                    <h5>Desserts</h5>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- Popular Restaurants Section -->
+<section class="restaurants-section py-5">
+    <div class="container">
+
+        <div class="d-flex justify-content-between align-items-center mb-4">
+            <div>
+                <h2 class="section-title">Popular Restaurants</h2>
+                <p class="text-muted">Discover the best restaurants near you</p>
+            </div>
+
+            <a href="#" class="view-all">View All</a>
         </div>
 
-        <div class="food-card">
-            <img src="./asset/download (3).jpg" alt="Grill Chicken">
-            <h3>Grill Chicken</h3>
-            <p>500 INR</p>
-            <button>Add To Cart</button>
+        <div class="row g-4">
+
+            <!-- Restaurant 1 -->
+            <div class="col-md-6 col-lg-3">
+                <div class="restaurant-card">
+                    <img src="https://images.unsplash.com/photo-1571091718767-18b5b1457add?w=500"
+                         alt="Burger King">
+
+                    <div class="restaurant-info">
+                        <h5>Burger King</h5>
+                        <p class="restaurant-rating">⭐ 4.5</p>
+                        <p>Burgers, Fast Food</p>
+                        <div class="restaurant-meta">
+                            <span>25-30 min</span>
+                            <span>₹150 for two</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Restaurant 2 -->
+            <div class="col-md-6 col-lg-3">
+                <div class="restaurant-card">
+                    <img src="https://images.unsplash.com/photo-1571407970349-bc81e7e96d47?w=500"
+                         alt="Pizza Hut">
+
+                    <div class="restaurant-info">
+                        <h5>Pizza Hut</h5>
+                        <p class="restaurant-rating">⭐ 4.3</p>
+                        <p>Pizza, Italian</p>
+                        <div class="restaurant-meta">
+                            <span>30-35 min</span>
+                            <span>₹250 for two</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Restaurant 3 -->
+            <div class="col-md-6 col-lg-3">
+                <div class="restaurant-card">
+                    
+                <img src="https://images.unsplash.com/photo-1633945274405-b6c8069047b0?w=500"
+                    alt="Paradise Biryani">
+
+
+                    <div class="restaurant-info">
+                        <h5>Paradise Biryani</h5>
+                        <p class="restaurant-rating">⭐ 4.6</p>
+                        <p>Biryani, Indian</p>
+                        <div class="restaurant-meta">
+                            <span>20-30 min</span>
+                            <span>₹200 for two</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Restaurant 4 -->
+            <div class="col-md-6 col-lg-3">
+                <div class="restaurant-card">
+                    <img src="https://images.unsplash.com/photo-1513104890138-7c749659a591?w=500"
+                         alt="Domino's Pizza">
+
+                    <div class="restaurant-info">
+                        <h5>Domino's Pizza</h5>
+                        <p class="restaurant-rating">⭐ 4.4</p>
+                        <p>Pizza, Fast Food</p>
+                        <div class="restaurant-meta">
+                            <span>25-30 min</span>
+                            <span>₹180 for two</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- Popular Dishes Section -->
+<section class="popular-dishes py-5">
+    <div class="container">
+
+        <div class="section-heading text-center mb-5">
+            <h2>Popular Dishes</h2>
+            <p>Explore our most loved dishes</p>
         </div>
 
-        <div class="food-card">
-            <img src="./asset/download (1).jpg" alt="Dosa">
-            <h3>Dosa</h3>
-            <p>50 INR</p>
-            <button>Add To Cart</button>
+        <div class="row g-4">
+
+            <!-- Dish 1 -->
+            <div class="col-md-6 col-lg-3">
+                <div class="dish-card">
+                    <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=500"
+                         alt="Chicken Burger">
+
+                    <div class="dish-info">
+                        <h5>Chicken Burger</h5>
+                        <p>Juicy chicken burger with fresh vegetables.</p>
+                        <div class="dish-details">
+                            <span>⭐ 4.8</span>
+                            <strong>₹149</strong>
+                        </div>
+                        <button class="btn btn-warning w-100 mt-3" type="button">
+    Add to Cart
+</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Dish 2 -->
+            <div class="col-md-6 col-lg-3">
+                <div class="dish-card">
+                    <img src="https://images.unsplash.com/photo-1571407970349-bc81e7e96d47?w=500"
+                         alt="Margherita Pizza">
+
+                    <div class="dish-info">
+                        <h5>Margherita Pizza</h5>
+                        <p>Classic pizza topped with cheese and herbs.</p>
+                        <div class="dish-details">
+                            <span>⭐ 4.7</span>
+                            <strong>₹199</strong>
+                        </div>
+                        <button class="btn btn-warning w-100 mt-3" type="button">
+    Add to Cart
+</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Dish 3 -->
+            <div class="col-md-6 col-lg-3">
+                <div class="dish-card">
+                    <img src="https://images.unsplash.com/photo-1633945274405-b6c8069047b0?w=500"
+                         alt="Chicken Biryani">
+
+                    <div class="dish-info">
+                        <h5>Chicken Biryani</h5>
+                        <p>Delicious aromatic rice with spicy chicken.</p>
+                        <div class="dish-details">
+                            <span>⭐ 4.9</span>
+                            <strong>₹249</strong>
+                        </div>
+                       <button class="btn btn-warning w-100 mt-3" type="button">
+    Add to Cart
+</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Dish 4 -->
+            <div class="col-md-6 col-lg-3">
+                <div class="dish-card">
+                    <img src="https://images.unsplash.com/photo-1473093295043-cdd812d0e601?w=500"
+                         alt="Pasta">
+
+                    <div class="dish-info">
+                        <h5>Italian Pasta</h5>
+                        <p>Creamy pasta prepared with Italian flavours.</p>
+                        <div class="dish-details">
+                            <span>⭐ 4.6</span>
+                            <strong>₹179</strong>
+                        </div>
+                        <button class="btn btn-warning w-100 mt-3" type="button">
+    Add to Cart
+</button>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- Footer Section -->
+<footer class="footer-section">
+
+    <div class="container">
+
+        <div class="row">
+
+            <!-- Brand Information -->
+            <div class="col-lg-4 col-md-6 mb-4">
+                <h3 class="footer-logo">Foodie</h3>
+
+                <p>
+                    Delicious food delivered to your doorstep.
+                    Enjoy your favourite meals anytime, anywhere!
+                </p>
+            </div>
+
+            <!-- Quick Links -->
+            <div class="col-lg-4 col-md-6 mb-4">
+                <h5>Quick Links</h5>
+
+                <ul class="footer-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="login.html">Login</a></li>
+                    <li><a href="register.html">Register</a></li>
+                    <li><a href="cart.html">My Cart</a></li>
+                </ul>
+            </div>
+
+            <!-- Contact Information -->
+            <div class="col-lg-4 col-md-6 mb-4">
+                <h5>Contact Us</h5>
+
+                <p>Email: support@foodie.com</p>
+                <p>Phone: +91 98765 43210</p>
+                <p>Location: Coimbatore, India</p>
+            </div>
+
         </div>
 
-        <div class="food-card">
-            <img src="./asset/download (2).jpg" alt="Idli">
-            <h3>Idli</h3>
-            <p>50 INR</p>
-            <button>Add To Cart</button>
+        <hr>
+
+        <div class="text-center">
+            <p class="mb-0">
+                © 2026 Foodie. All Rights Reserved.
+            </p>
         </div>
 
     </div>
 
+</footer>
+
+
+    <script type="module" src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-+PW0IDVGGwmpaBQvcXY+W0BcpHpITFB3dSfSoGvDdHtLbrLpSbpGcvtQRM/BJpz+" crossorigin="anonymous"></script>
 </body>
 </html>
